@@ -15,6 +15,15 @@
       <itunes:email></itunes:email>
     </itunes:owner>
     <item>
+      <title>33. Making an AI Assistant's Chat Turn Durable: Why the Order Flipped, the Four Options, and the Two Plans</title>
+      <description>This is a follow-on to an earlier episode about long-running research for an AI assistant. That episode described a "research run": a background workflow that splits a hard question into sub-questions, answers each one with an ordinary short assistant session, and writes a report.</description>
+      <enclosure url="https://github.com/faughnn/PodBelly/releases/download/episodes/20261204-making-an-ai-assistant-s-chat-turn-durable-why-the-order-flipped-the-four-options-and-the-two-plans.m4a" length="16354028" type="audio/x-m4a"/>
+      <guid isPermaLink="false">podbelly-20261204-making-an-ai-assistant-s-chat-turn-durable-why-the-order-flipped-the-four-options-and-the-two-plans</guid>
+      <pubDate>Fri, 04 Dec 2026 09:23:49 +0000</pubDate>
+      <itunes:episode>33</itunes:episode>
+      <itunes:duration>22:21</itunes:duration>
+    </item>
+    <item>
       <title>32. Standards vs Regulations: Why a Law Points at a Document You Have to Buy</title>
       <description>What a technical standard is and how it differs from a regulation; harmonised standards and the presumption of conformity; who sells standards and why they're paywalled; editions, national adoptions and withdrawals; Scanner vs Analyst links; and why joining a regulatory database to a standards database matters.</description>
       <enclosure url="https://github.com/faughnn/PodBelly/releases/download/episodes/20261130-standards-vs-regulations-why-a-law-points-at-a-document-you-have-to-buy.m4a" length="18046666" type="audio/x-m4a"/>
